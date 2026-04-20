@@ -1,0 +1,10 @@
+<Configuration>
+    <Network>
+        <IPAddress>192.168.1.1</IPAddress>
+        <Protocol>HTTP</Protocol>
+    </Network>
+    <Display>
+        <Resolution>1920x1080</Resolution>
+        <Theme>Dark</Theme>
+    </Display>
+</Configuration>

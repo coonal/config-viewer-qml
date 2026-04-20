@@ -1,0 +1,23 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <!-- Define valid values for Protocol -->
+    <xs:element name="Protocol">
+        <xs:simpleType>
+            <xs:restriction base="xs:string">
+                <xs:enumeration value="HTTP"/>
+                <xs:enumeration value="HTTPS"/>
+                <xs:enumeration value="FTP"/>
+            </xs:restriction>
+        </xs:simpleType>
+    </xs:element>
+
+    <!-- Define valid values for Theme -->
+    <xs:element name="Theme">
+        <xs:simpleType>
+            <xs:restriction base="xs:string">
+                <xs:enumeration value="Dark"/>
+                <xs:enumeration value="Light"/>
+                <xs:enumeration value="Blue"/>
+            </xs:restriction>
+        </xs:simpleType>
+    </xs:element>
+</xs:schema>
